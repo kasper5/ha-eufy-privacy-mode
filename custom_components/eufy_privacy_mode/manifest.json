@@ -1,11 +1,16 @@
 {
- "domain":"eufy_privacy_mode",
- "name":"Eufy Privacy Mode",
- "version":"0.1.1",
- "config_flow":true,
- "documentation":"https://github.com/mscodemonkey/eufy-mega-security",
- "integration_type":"device",
- "iot_class":"cloud_polling",
- "requirements":["nodejs-wheel-binaries==24.19.0"],
- "codeowners":[]
+  "domain": "eufy_privacy_mode",
+  "name": "Eufy Privacy Mode",
+  "version": "0.1.1",
+  "config_flow": true,
+  "documentation": "https://github.com/kasper5/ha-eufy-privacy-mode",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "nodejs-wheel-binaries==24.19.0"
+  ],
+  "codeowners": [
+    "@kasper5"
+  ],
+  "issue_tracker": "https://github.com/kasper5/ha-eufy-privacy-mode/issues"
 }

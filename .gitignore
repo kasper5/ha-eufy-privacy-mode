@@ -5,3 +5,4 @@ __pycache__/
 *.zip
 .venv/
 secrets.yaml
+dist/
