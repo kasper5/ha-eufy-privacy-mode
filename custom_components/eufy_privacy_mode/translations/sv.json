@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Eufy Privacy Mode",
+        "description": "Använd ett separat Eufy-konto med delad administratörsåtkomst. Konfigurationen läser bara status. Ange hela serienumret från Om enheten. Lämna koden tom först.",
+        "data": {
+          "email": "E-post",
+          "password": "Lösenord",
+          "country": "Landskod",
+          "serial": "Serienummer",
+          "ip": "Kamerans IP-adress",
+          "code": "E-postkod vid verifiering"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Eufy Privacy Mode är redan konfigurerad."
+    },
+    "error": {
+      "invalid": "Kontrollera serienummer, lokal IPv4-adress och landskod.",
+      "login": "Eufy-inloggningen misslyckades. Kontrollera konto, kod och anslutning.",
+      "inventory": "Kunde inte läsa enhetslistan.",
+      "verification": "Eufy begär en e-postkod. Skriv in koden och skicka igen.",
+      "captcha": "Eufy kräver CAPTCHA. Denna testversion saknar stöd för det.",
+      "identity": "Kontrollera serienumret, direkt Wi-Fi och administratörsbehörighet för T8417.",
+      "connect": "Kunde inte ansluta till kameran. Kontrollera IP, IoT-nät och åtkomst.",
+      "read": "Kameran bekräftade inte läget. Stäng eventuell livevisning och kontrollera anslutningen.",
+      "runtime": "Kunde inte köra Node-paketet i Core.",
+      "timeout": "Tidsgränsen för avläsningen passerades.",
+      "uncertain": "Ingen säker bekräftelse från kameran.",
+      "control": "Kontrollera läget i Eufy-appen."
+    }
+  }
+}

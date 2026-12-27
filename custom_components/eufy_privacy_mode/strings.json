@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Eufy Privacy Mode",
+        "description": "Use a dedicated Eufy account with shared admin access to this camera. Enter the full serial number, local camera IP and two-letter account country. Leave the verification code blank initially. Setup only reads status.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "country": "Country code",
+          "serial": "Serial number",
+          "ip": "Camera IPv4 address",
+          "code": "Email verification code"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Eufy Privacy Mode is already configured."
+    },
+    "error": {
+      "invalid": "Check serial number, private IPv4 address and country code.",
+      "login": "Check account, code and connection.",
+      "inventory": "Could not read the device list.",
+      "verification": "Enter the email verification code and submit again.",
+      "captcha": "CAPTCHA is not supported.",
+      "identity": "Check the T8417 serial number, standalone Wi-Fi connection and admin access.",
+      "connect": "Check the camera IP and network access.",
+      "read": "Camera did not confirm status. Close live view and try again.",
+      "runtime": "Could not run Node in Core.",
+      "timeout": "Camera read timed out.",
+      "uncertain": "Camera state is unconfirmed.",
+      "control": "Check the camera in the Eufy app."
+    }
+  }
+}
