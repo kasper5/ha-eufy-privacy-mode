@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
+
+- Rebuilt the bundled worker from upstream v0.1.327.
+- Included upstream MIT and jpeg-js BSD-3-Clause licenses.
+- Verified bundled npm dependencies and worker self-tests.
+
+- Added MIT licensing and included license files in the installation archive.
 
 - Added local Home Assistant branding, HACS metadata and repository links.
 - Documented switch semantics, device verification, storage and troubleshooting.

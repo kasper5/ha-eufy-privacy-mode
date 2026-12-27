@@ -1,0 +1,11 @@
+title = "Eufy Privacy Mode"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public upstream MEGA_PRESET_KEY from Eufy Mega Security v0.1.327"
+condition = "AND"
+paths = ['''^custom_components/eufy_privacy_mode/worker\.mjs$''']
+regexTarget = "match"
+regexes = ['''MEGA_PRESET_KEY\s*=\s*["'][^"']+["']''']

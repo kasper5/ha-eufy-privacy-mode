@@ -1,26 +1,3 @@
-/* Eufy privacy. Home Assistant privacy control. Includes Eufy Mega Security v0.1.327 from https://github.com/mscodemonkey/eufy-mega-security
-MIT License
-
-Copyright (c) 2026 Martin Steven
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-*/
 var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
@@ -47,9 +24,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/lib/encoder.js
+// node_modules/jpeg-js/lib/encoder.js
 var require_encoder = __commonJS({
-  "../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/lib/encoder.js"(exports, module) {
+  "node_modules/jpeg-js/lib/encoder.js"(exports, module) {
     var btoa = btoa || function(buf) {
       return Buffer.from(buf).toString("base64");
     };
@@ -1124,9 +1101,9 @@ var require_encoder = __commonJS({
   }
 });
 
-// ../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/lib/decoder.js
+// node_modules/jpeg-js/lib/decoder.js
 var require_decoder = __commonJS({
-  "../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/lib/decoder.js"(exports, module) {
+  "node_modules/jpeg-js/lib/decoder.js"(exports, module) {
     var JpegImage = (function jpegImage() {
       "use strict";
       var dctZigZag = new Int32Array([
@@ -2186,9 +2163,9 @@ var require_decoder = __commonJS({
   }
 });
 
-// ../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/index.js
+// node_modules/jpeg-js/index.js
 var require_jpeg_js = __commonJS({
-  "../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/jpeg-js/index.js"(exports, module) {
+  "node_modules/jpeg-js/index.js"(exports, module) {
     var encode = require_encoder();
     var decode3 = require_decoder();
     module.exports = {
@@ -8584,7 +8561,7 @@ function integer(value) {
   return Number.isSafeInteger(parsed) ? parsed : null;
 }
 
-// eufy-privacy.ts
+// eufy-privacy-audit.ts
 import assert from "node:assert/strict";
 
 // src/stream/ppcs-video-timing.ts
@@ -15334,7 +15311,7 @@ function delay3(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
 
-// eufy-privacy.ts
+// eufy-privacy-audit.ts
 import { isIPv4 } from "node:net";
 function inspect2(data, client) {
   const cams = parseMegaInventory(data).filter((x2) => x2.model === "T8417");

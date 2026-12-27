@@ -1,7 +1,7 @@
 {
   "domain": "eufy_privacy_mode",
   "name": "Eufy Privacy Mode",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "config_flow": true,
   "documentation": "https://github.com/kasper5/ha-eufy-privacy-mode",
   "integration_type": "device",

@@ -33,7 +33,10 @@ if tag is not None:
 archive = out / f"{component.name}-v{version}.zip"
 with ZipFile(archive, "w", ZIP_DEFLATED) as z:
     for path in sorted(component.rglob("*")):
-        if path.is_file() and path.suffix in {".json", ".py", ".png", ".yaml", ".mjs"}:
+        if path.is_file() and (
+            path.suffix in {".json", ".py", ".png", ".yaml", ".mjs"}
+            or path.name in {"LICENSE", "LICENSE.upstream", "LICENSE.jpeg-js"}
+        ):
             if path.is_symlink() or path.name.startswith(".") or path.name == "secrets.yaml":
                 raise SystemExit(f"Refusing unexpected file: {path.name}")
             z.write(path, path.relative_to(root))
